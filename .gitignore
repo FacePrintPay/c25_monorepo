@@ -5,3 +5,5 @@ build/
 *.log
 .DS_Store
 .vercel
+*.bak
+__pycache__/
