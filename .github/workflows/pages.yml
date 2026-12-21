@@ -30,7 +30,7 @@ jobs:
         with:
           enablement: true
 
-      - name: Build static site
+      - name: Build site
         shell: bash
         run: |
           mkdir -p site
@@ -38,22 +38,10 @@ jobs:
             cp -r docs/* site/ 2>/dev/null || true
           fi
           if [ ! -f site/index.html ]; then
-            cat > site/index.html <<'EOF'
-            <!doctype html>
-            <html lang="en">
-              <head>
-    <meta charset="utf-8">
-    <title>Repository</title>
-  </head>
-              <body>
-    <h1>Repository</h1>
-    <p>GitHub Pages enabled.</p>
-  </body>
-            </html>
-EOF
+            printf '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Repository</title></head><body><h1>Repository</h1><p>GitHub Pages enabled.</p></body></html>\n' > site/index.html
           fi
 
-      - name: Upload pages artifact
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./site
