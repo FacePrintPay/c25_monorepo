@@ -1,0 +1,16 @@
+{
+  "repo": "FacePrintPay/c25_monorepo",
+  "stack": [
+    ".json(16)",
+    ".md(13)",
+    ".js(8)",
+    ".yml(3)"
+  ],
+  "what_it_does": "apps/aimetaverse/package.json",
+  "file_count": 52,
+  "gh_pages_url": "https://faceprintpay.github.io/c25_monorepo/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_monorepo/README.md"
+  ],
+  "synced_at": "2026-12-21T21:22:48.922570"
+}
