@@ -1,34 +1,13 @@
 # c25_monorepo
 
-- MASTER_ARTIFACT_INDEX.md
-- ingest_vaults.py
-- package.json
-- turbo.json
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- apps/aimetaverse/index.js
-- apps/aimetaverse/package.json
-- apps/backend/package.json
-- apps/frontend/package.json
-- apps/frontend/public/vault_index.json
-- apps/mesh-plugin/src/mesh_client.py
-- apps/mesh-plugin/src/mesh_daemon.py
-- apps/pathos-ai/index.js
-- apps/pathos-ai/package.json
-- apps/planetary-agents/index.js
-- apps/planetary-agents/package.json
-- apps/sovereign-gtp/index.js
-- apps/sovereign-gtp/package.json
-- apps/total-recall/index.js
-- apps/total-recall/package.json
-- apps/videocourts/index.js
-- apps/videocourts/package.json
-- apps/yesquid-pro/index.js
-- apps/yesquid-pro/package.json
-- packages/agentik/index.js
-- packages/agentik/package.json
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+c25_monorepo — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 53 tracked modules with RPA + NLP build automation.
+
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
+
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
